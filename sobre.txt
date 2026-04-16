@@ -1,0 +1,8 @@
+uma empresa que cria websites, e foomos contratados para melhorar o site da playstation, fazer uma empresa que tenha um cliente no mínimo 4 páginas 
+4 páginas 
+Nome de Empresa de consultoria: 
+TEMA : Americanas
+1 primeira página/ Págian Inicial/ Index.html/ header com o banner logo em baixo, com 4 imagens linkadas
+com 4 itens em banners em baixo um de 4 papelaria,2 maquiagem, 1 eletrodomésticos,3 móveis 
+2 Segunda página Produtos 
+Produtos.html/
